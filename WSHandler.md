@@ -18,3 +18,15 @@ Now when you run
 WSHandlerInstance.connect()
 ```
 That function will be run after connecting.
+
+# Using WSS
+To use WSS instead of WS, you need to add
+```py
+ssl_context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+localhost_pem = pathlib.Path(__file__).with_name("localhost.pem")
+ssl_context.load_verify_locations(localhost_pem)
+```
+You also need to add the keyword argument to WSHandler like:
+```py
+WSHandlerInstance = WebsJSON.WSHandler("ws://ip:port", ssl=ssl_context) # You can use onConnect with this, I just removed it for this example
+```
