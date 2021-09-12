@@ -23,6 +23,9 @@ That function will be run after connecting.
 # Using WSS
 To use WSS instead of WS, you need to add
 ```py
+import pathlib
+import ssl
+
 ssl_context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
 localhost_pem = pathlib.Path(__file__).with_name("localhost.pem")
 ssl_context.load_verify_locations(localhost_pem)
