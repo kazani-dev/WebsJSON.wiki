@@ -8,6 +8,8 @@ To create a onConnect function:
 ```py
 async def onConnect(websocket):
     # do something here, like maybe sending a Auth request to the server
+    # example auth request with format {"type":"auth", "token":"abcd1234"}
+    websocket.send('{"type":"auth", "token":"abcd1234"}')
 
 WSHandlerInstance = WebsJSON.WSHandler("ws://ip:port", onConnect = onConnect)
 ```
