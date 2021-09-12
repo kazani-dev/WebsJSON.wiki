@@ -28,5 +28,6 @@ ssl_context.load_verify_locations(localhost_pem)
 ```
 You also need to add the keyword argument to WSHandler like:
 ```py
-WSHandlerInstance = WebsJSON.WSHandler("ws://ip:port", ssl=ssl_context) # You can use onConnect with this, I just removed it for this example
+WSHandlerInstance = WebsJSON.WSHandler("ws://ip:port", ssl=ssl_context) 
+# You can use onConnect with this, I just removed it for this example
 ```
