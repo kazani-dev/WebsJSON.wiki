@@ -1,4 +1,5 @@
-### You define a WSHandler instance like
+# Defining a WSHandler instance
+You define a WSHandler instance like
 ```py
 WSHandlerInstance = WebsJSON.WSHandler("ws://ip:port")
 ```
